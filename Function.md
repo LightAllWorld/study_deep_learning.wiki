@@ -46,9 +46,11 @@
     Ex) feed_dict = {X:x_data, Y:y_data}
 
 ### Sigmoid
--
+- 값을 0 ~ 1 사이의 값으로 변환시켜주는 함수.
+- usage : tf.sigmoid(<expression>)<br>
+    Ex) tf.sigmoid(tf.matmul(X, W) + b)
 
 ### matmul
 - 행렬 곱 연산 함수.
-- usage : tf.matmul(<mmtrix variable>, <matrix variable>)
+- usage : tf.matmul(<mmtrix variable>, <matrix variable>)<br>
     Ex)tf.matmul(X, W)
