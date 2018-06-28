@@ -35,22 +35,28 @@
 - usage : tf.Session()<br>
     Ex) sess = tf.Session()
 
-### cast
+### cast()
 - 인자로 전달된 것의 데이터 타입을 재설정해주는 함수.
 - usage : tf.cast(<parameter>, <data type>)<br>
     Ex) tf.cast( hypothesis > 0.5, dtype = tf.float32)
 
-### feed_dict
+### feed_dict()
 - placeholder에 값을 할당해주는 함수.
 - usage : feed_dict = {<placeholder 1>:<data 1>, <placeholder 2>:<data 2>, ...}<br>
     Ex) feed_dict = {X:x_data, Y:y_data}
 
-### Sigmoid
+### Sigmoid()
 - 값을 0 ~ 1 사이의 값으로 변환시켜주는 함수.
 - usage : tf.sigmoid(<expression>)<br>
     Ex) tf.sigmoid(tf.matmul(X, W) + b)
 
-### matmul
+### matmul()
 - 행렬 곱 연산 함수.
 - usage : tf.matmul(<mmtrix variable>, <matrix variable>)<br>
     Ex)tf.matmul(X, W)
+
+### Cross Entropy (개념적설명)
+- Non-negative함. => 항상 값이 0과 1사이의 값으로 표현이 됨. 즉, 결과가 항상 양수이다.
+- 때문에 주로 cost function으로 사용.
+- usage : tf.nn.softmax_cross_entropy_with_logits(<logits>, <labels>)  
+    Ex) -tf.reduce_mean(Y*tf.log(hypothesis) + (1-Y)*tf.log(1-hypothesis)) => 수식을 표현
