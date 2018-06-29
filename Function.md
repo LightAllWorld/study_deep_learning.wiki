@@ -54,6 +54,9 @@
 - 행렬 곱 연산 함수.
 - usage : tf.matmul(<mmtrix variable>, <matrix variable>)<br>
     Ex)tf.matmul(X, W)
+<br>
+* cross entropy 나온 배경
+- sigmoid를 cost function으로 사용할 때 local optimize에 빠질 확률이 높아서 잘 쓰이지 않음 => 시작위치에 따라 값이 다르게 학습됨.
 
 ### Cross Entropy (개념적설명)
 - Non-negative함. => 항상 값이 0과 1사이의 값으로 표현이 됨. 즉, 결과가 항상 양수이다.
