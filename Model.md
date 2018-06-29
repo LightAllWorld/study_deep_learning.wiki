@@ -16,7 +16,7 @@
     - 주로 2가지를 분류할 때 사용.
 
 * Multinomial classification
-    - Binary Logistic으로 구현가능. 각각의 classifier 가 존재해야함 -> 매우 복잡.
+    - Binary Logistic으로 구현가능. 각각의 classifier 가 존재해야함 -> 매우 복잡. -> 하나의 classifier를 통해 분류가 가능. 이것이 softmax
     - matrix 곱연산을 통해 단순화를 이룸.
 
 3. Softmax classification
