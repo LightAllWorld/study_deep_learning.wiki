@@ -14,3 +14,5 @@
   - Score가 들어오면 Probability로 변환해주는 것
 
 * One-hot Encoding
+  - 1개만 활성화 해주는 함수.
+  - 0과 1을 가지고 표현.
