@@ -63,3 +63,8 @@
 - 때문에 주로 cost function으로 사용.
 - usage : tf.nn.softmax_cross_entropy_with_logits(<logits>, <labels>)  
     Ex) -tf.reduce_mean(Y*tf.log(hypothesis) + (1-Y)*tf.log(1-hypothesis)) => 수식을 표현
+
+### minmax-scalar
+- Normalized시 주로 사용
+- usage : minmax-scalar(<data>)
+    Ex) minmax-scalar(xy)
