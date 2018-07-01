@@ -66,5 +66,5 @@
 
 ### minmax-scalar
 - Normalized시 주로 사용
-- usage : minmax-scalar(<data>)
+- usage : minmax-scalar(<data>)  
     Ex) minmax-scalar(xy)
